@@ -89,7 +89,7 @@
 .event { margin-bottom: 11px; padding: 11px; border: 2.5px solid #1C120B; border-radius: 12px; background: #FAF4EA; box-shadow: 4px 4px 0 #1C120B; }
 .event h4 { margin: 0 0 4px; font-size: 17px; font-weight: 800; letter-spacing: -0.03em; }
 .event p { margin: 0 0 8px; font: 500 10.5px var(--font-mono); color: #5B4D42; }
-.eventDim { opacity: 0.75; }
+.eventDim { opacity: 0.88; }
 .eventDim p { margin: 0; }
 .who { display: flex; }
 .who b { width: 20px; height: 20px; margin-right: -5px; border: 2px solid #1C120B; border-radius: 50%; animation: pop 3.2s ease-in-out infinite; }
