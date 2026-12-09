@@ -27,6 +27,16 @@ Piece pages move with the reader (since 2026-10-31, `src/app/work/piece-motion.t
 
 /work/ebbline (since 2026-11-26): the third own concept from the fortnightly task, a launch page for Ebbline, a made-up European cash-flow forecasting app, whose hero is a working demo: four what-ifs redraw ninety days of sample cash. Its experiment is the browser's own motion tools: native CSS scroll timelines for the explainer and same-document View Transitions for the demo readout. The running page is at https://concepts.verastack.dev/ebbline/ (source in the concepts repo under `ebbline/`). The piece wears Ebbline's sand and sea-ink with Familjen Grotesk and Azeret Mono (`font: 'familjen'`, `mono: 'azeret'`) and a tide-line motif (`tide` in `piece-motif.tsx`).
 
+Accessibility pass to WCAG 2.2 AA. Checked with axe-core at 1280 and 375 px on home, /work, a piece page, /tools, the AI search check, /blog, a post, /founder and /launch-kit: 118 failing elements went down to 8. Changes:
+- Footer column headings: the 0.7 opacity is gone, so they now clear 4.5:1.
+- The press label and the footer bar now use `--muted` instead of the hard-coded #6b6f63.
+- Inline links in the piece breadcrumb, the /tools intro and the launch-kit notes are underlined, so they no longer rely on colour alone.
+- The mod-shelf install commands take keyboard focus.
+- The film play button has a real focus outline.
+- The dimmed event row in the products mockup is raised to 0.88 opacity.
+
+The 8 left are the blurred "locked check" teasers on /tools/ai-search-check. They are aria-hidden and decorative on purpose, which makes them incidental text under WCAG, so they stay.
+
 Product version strings in `src/data/products.ts` are kept by hand: bump them when a product
 releases (rigseed set to v0.1.7 on 2026-10-16, it had drifted at v0.1.3).
 
