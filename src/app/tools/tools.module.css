@@ -13,5 +13,5 @@
 .n { font: 500 11px var(--font-mono); color: var(--signal); }
 .card b, .soon b { font-size: 24px; letter-spacing: -0.035em; }
 .line { font-size: 15.5px; line-height: 1.55; color: var(--muted); }
-.line a { color: var(--text); }
+.line a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .go { margin-top: auto; padding-top: 10px; font-weight: 700; color: var(--signal); }

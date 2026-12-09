@@ -51,7 +51,7 @@
 .ba [data-tone='after'] { color: var(--signal); }
 .ba span[aria-hidden] { font-size: 0.5em; color: var(--muted); }
 .note { max-width: 52ch; margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--muted); }
-.note a { color: var(--text); }
+.note a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
 /* From mockup A: the proof cards. */
 .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
