@@ -34,7 +34,7 @@
 .page[data-shape='sheet'] .h2, .page[data-shape='sheet'] .kind { text-transform: uppercase; letter-spacing: 0.12em; }
 
 .crumb { margin: 0 0 28px; font: 500 11px var(--p-mono); color: var(--p-muted); }
-.crumb a { color: var(--p-fg); }
+.crumb a { color: var(--p-fg); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .crumb em { font-style: normal; color: var(--p-accent); }
 
 .hero { display: grid; gap: 32px; align-items: center; margin-bottom: 40px; }

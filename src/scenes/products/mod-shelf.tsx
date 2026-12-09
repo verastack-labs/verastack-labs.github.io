@@ -17,7 +17,9 @@ function Install({ mod }: { mod: Mod }) {
   }
   return (
     <div className={styles.modInstall}>
-      <code>{mod.install}</code>
+      {/* Focusable: on a phone the command scrolls sideways, and a keyboard
+          user needs a way to reach the end of it. */}
+      <code tabIndex={0} aria-label={`Install command: ${mod.install}`}>{mod.install}</code>
       <button type="button" onClick={copy} aria-label={`Copy the install command for ${mod.name}`}>
         {copied ? 'copied' : 'copy'}
       </button>
